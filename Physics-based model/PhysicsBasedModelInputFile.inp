@@ -909,7 +909,7 @@ HighEString-1.144, 3, 3, 0
 ** STEP: DynamicImplicitSim
 *Step, name=DynamicImplicitSim, nlgeom=YES, inc=12000
 *Dynamic,application=TRANSIENT FIDELITY
-12, 12, 2e-05, 2.0833333e-05
+0.25, 0.25, 2e-05, 2.0833333e-05
 ** 
 ** BOUNDARY CONDITIONS
 **
