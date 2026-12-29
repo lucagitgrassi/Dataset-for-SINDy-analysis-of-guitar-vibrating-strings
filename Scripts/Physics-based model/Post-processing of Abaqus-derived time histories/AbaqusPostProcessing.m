@@ -34,7 +34,7 @@ endpath = fullfile('C:\Users\DefaultUser', ...
                     'Path');
 
 % output folder for the plots
-outdir = fullfile(endpath, 'outputPlots_FFT_09122026');
+outdir = fullfile(endpath, 'outputFolderName');
 
 % --------------------------- END EDITABLE ------------------------------ %
 
